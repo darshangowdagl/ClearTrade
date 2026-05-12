@@ -1,14 +1,12 @@
+import { Link } from "react-router-dom";
+
 export default function Footer() {
   return (
     <footer className="bg-[#fbfbfb] border-t border-gray-200 pt-16 pb-8">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
           <div className="col-span-1">
-            <img
-              src="media/images/logo.svg"
-              alt="Zerodha"
-              className="w-32 mb-6"
-            />
+            <img src="/images/logo.svg" alt="Zerodha" className="w-32 mb-6" />
             <p className="text-sm text-gray-500">
               &copy; 2010 - 2024, Not Zerodha Broking Ltd.
               <br /> All rights reserved.
@@ -17,110 +15,110 @@ export default function Footer() {
 
           <div className="col-span-1 flex flex-col space-y-3">
             <p className="text-lg font-medium text-gray-800 mb-2">Company</p>
-            <a
-              href="#"
+            <Link
+              to="/about"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               About
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/product"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Products
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/pricing"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Pricing
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Referral programme
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Careers
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Zerodha.tech
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Press & media
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Zerodha cares (CSR)
-            </a>
+            </Link>
           </div>
 
           <div className="col-span-1 flex flex-col space-y-3">
             <p className="text-lg font-medium text-gray-800 mb-2">Support</p>
-            <a
-              href="#"
+            <Link
+              to="/support"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Contact
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/support"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Support portal
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Z-Connect blog
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               List of charges
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Downloads & resources
-            </a>
+            </Link>
           </div>
 
           <div className="col-span-1 flex flex-col space-y-3">
             <p className="text-lg font-medium text-gray-800 mb-2">Account</p>
-            <a
-              href="#"
+            <Link
+              to="/signup"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Open an account
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               Fund transfer
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/"
               className="text-gray-500 hover:text-blue-600 transition-colors"
             >
               60 day challenge
-            </a>
+            </Link>
           </div>
         </div>
 

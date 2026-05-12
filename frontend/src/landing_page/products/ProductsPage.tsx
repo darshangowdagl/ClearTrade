@@ -8,7 +8,6 @@ import Footer from "../Footer";
 export default function ProductsPage() {
   return (
     <>
-      <Navbar />
       <Hero />
       <LeftSection
         imageURL="/images/kite.png"
@@ -57,7 +56,6 @@ export default function ProductsPage() {
         blog.
       </p>
       <Universe />
-      <Footer />
     </>
   );
 }

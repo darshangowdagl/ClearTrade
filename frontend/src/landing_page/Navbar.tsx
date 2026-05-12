@@ -1,4 +1,5 @@
 import { Menu } from "lucide-react";
+import { Link } from "react-router-dom"; // 1. Import Link
 
 export default function Navbar() {
   return (
@@ -6,13 +7,10 @@ export default function Navbar() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           <div className="flex-shrink-0 flex items-center">
-            <a href="#">
-              <img
-                src="media/images/logo.svg"
-                alt="Zerodha Logo"
-                className="w-32"
-              />
-            </a>
+            {/* 2. Change <a> to <Link> and use 'to' instead of 'href' */}
+            <Link to="/">
+              <img src="/images/logo.svg" alt="Zerodha Logo" className="w-32" />
+            </Link>
           </div>
 
           {/* Mobile menu button */}
@@ -24,36 +22,36 @@ export default function Navbar() {
 
           {/* Desktop Menu */}
           <div className="hidden lg:flex lg:items-center lg:space-x-8">
-            <a
-              href="#"
+            <Link
+              to="/signup"
               className="text-gray-500 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors"
             >
               Signup
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/about"
               className="text-gray-500 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors"
             >
               About
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/product"
               className="text-gray-500 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors"
             >
               Product
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/pricing"
               className="text-gray-500 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors"
             >
               Pricing
-            </a>
-            <a
-              href="#"
+            </Link>
+            <Link
+              to="/support"
               className="text-gray-500 hover:text-blue-600 px-3 py-2 text-sm font-medium transition-colors"
             >
               Support
-            </a>
+            </Link>
           </div>
         </div>
       </div>

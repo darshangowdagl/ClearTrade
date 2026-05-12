@@ -3,7 +3,7 @@ export default function Hero() {
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 mb-12">
       <div className="flex flex-col items-center text-center">
         <img
-          src="media/images/homeHero.png"
+          src="/images/homeHero.png"
           alt="Hero Image"
           className="mb-12 max-w-full h-auto w-[800px]"
         />

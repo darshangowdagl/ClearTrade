@@ -6,7 +6,7 @@ export default function Education() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="flex justify-center md:justify-start">
           <img
-            src="media/images/education.svg"
+            src="/images/education.svg"
             alt="Education"
             className="w-[70%]"
           />

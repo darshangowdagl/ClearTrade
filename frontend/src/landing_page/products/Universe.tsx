@@ -17,7 +17,7 @@ export default function Universe() {
             className="flex flex-col items-center justify-center p-4"
           >
             <img
-              src="media/images/smallcaseLogo.png"
+              src="/images/smallcaseLogo.png"
               alt="Partner Logo"
               className="w-48 mb-4 opacity-80 hover:opacity-100 transition-opacity cursor-pointer"
             />

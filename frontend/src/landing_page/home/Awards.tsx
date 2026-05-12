@@ -4,7 +4,7 @@ export default function Awards() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
         <div className="p-4 md:p-12">
           <img
-            src="media/images/largestBroker.svg"
+            src="/images/largestBroker.svg"
             alt="Largest Broker"
             className="w-full h-auto"
           />
@@ -30,7 +30,7 @@ export default function Awards() {
             </ul>
           </div>
           <img
-            src="media/images/pressLogos.png"
+            src="/images/pressLogos.png"
             alt="Press Logos"
             className="w-[90%] mx-auto md:mx-0 mt-8"
           />

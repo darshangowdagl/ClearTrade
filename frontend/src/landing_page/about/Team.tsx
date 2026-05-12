@@ -10,7 +10,7 @@ export default function Team() {
       <div className="grid grid-cols-1 md:grid-cols-2 gap-12 py-12 text-gray-600 leading-loose text-lg">
         <div className="flex flex-col items-center text-center">
           <img
-            src="media/images/nithinKamath.jpg"
+            src="/images/nithinKamath.jpg"
             alt="Nithin Kamath"
             className="rounded-full w-1/2 object-cover"
           />

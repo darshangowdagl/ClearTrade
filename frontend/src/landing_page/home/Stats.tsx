@@ -57,7 +57,7 @@ export default function Stats() {
 
         <div className="p-4 md:p-8 flex flex-col items-center">
           <img
-            src="media/images/ecosystem.png"
+            src="/images/ecosystem.png"
             alt="Ecosystem"
             className="w-[90%] mb-8"
           />

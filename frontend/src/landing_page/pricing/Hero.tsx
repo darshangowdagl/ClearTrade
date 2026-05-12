@@ -13,7 +13,7 @@ export default function Hero() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-12 py-20 text-center">
         <div className="p-4">
           <img
-            src="media/images/pricingEquity.svg"
+            src="/images/pricingEquity.svg"
             alt="Free Equity"
             className="w-[60%] mx-auto mb-6"
           />
@@ -27,7 +27,7 @@ export default function Hero() {
         </div>
         <div className="p-4">
           <img
-            src="media/images/intradayTrades.svg"
+            src="/images/intradayTrades.svg"
             alt="Intraday Trades"
             className="w-[60%] mx-auto mb-6"
           />
@@ -41,7 +41,7 @@ export default function Hero() {
         </div>
         <div className="p-4">
           <img
-            src="media/images/pricingEquity.svg"
+            src="/images/pricingEquity.svg"
             alt="Free Direct MF"
             className="w-[60%] mx-auto mb-6"
           />

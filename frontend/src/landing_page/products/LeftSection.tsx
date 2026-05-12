@@ -53,7 +53,7 @@ export default function LeftSection({
               {googlePlay && (
                 <a href={googlePlay}>
                   <img
-                    src="media/images/googlePlayBadge.svg"
+                    src="/images/googlePlayBadge.svg"
                     alt="Get it on Google Play"
                     className="h-10"
                   />
@@ -62,7 +62,7 @@ export default function LeftSection({
               {appStore && (
                 <a href={appStore}>
                   <img
-                    src="media/images/appstoreBadge.svg"
+                    src="/images/appstoreBadge.svg"
                     alt="Download on the App Store"
                     className="h-10"
                   />
