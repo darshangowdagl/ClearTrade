@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2020" /* Modern JavaScript features */,
+    "module": "CommonJS" /* Standard for Node.js */,
+    "rootDir": "./src" /* Where your .ts files live */,
+    "outDir": "./dist" /* Where compiled .js files go */,
+    "esModuleInterop": true /* Fixes the Express import error */,
+    "forceConsistentCasingInFileNames": true /* Best practice for Mac/Linux */,
+    "strict": true /* Enables all strict type-checking */,
+    "skipLibCheck": true /* Speeds up compilation */
+  },
+  "include": ["src/**/*"] /* Tell TS to look in the src folder */,
+  "exclude": ["node_modules"] /* Don't try to compile your libraries */
+}
